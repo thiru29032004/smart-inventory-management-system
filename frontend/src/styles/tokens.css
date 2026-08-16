@@ -1,0 +1,64 @@
+/*
+  StockPilot design tokens.
+  Palette is deliberately restrained: warm neutral background, deep indigo
+  for structure/navigation, one cool teal accent reserved for primary
+  actions. Status colors carry meaning on their own (not just via color)
+  and are paired with icons/labels wherever used.
+*/
+
+:root {
+  /* Surfaces */
+  --bg: #f6f4ef;
+  --surface: #ffffff;
+  --surface-muted: #efece4;
+  --surface-hover: #f1efe8;
+
+  /* Text */
+  --text: #1e2333;
+  --text-muted: #5c6270;
+  --text-faint: #8b8f9a;
+
+  /* Structure */
+  --border: #e1ddd2;
+  --border-strong: #cfc9ba;
+
+  /* Brand */
+  --primary: #202c52;
+  --primary-hover: #16203e;
+  --primary-tint: #e9ebf3;
+
+  /* Accent (single cool accent for primary actions) */
+  --accent: #16807f;
+  --accent-hover: #106462;
+  --accent-tint: #e2f2f1;
+
+  /* Status */
+  --success: #2f8f5b;
+  --success-tint: #e7f5ed;
+  --warning: #c17f1f;
+  --warning-tint: #fbf1de;
+  --danger: #c1443a;
+  --danger-tint: #fbeae8;
+  --info: #3568b5;
+  --info-tint: #e8f0fb;
+
+  /* Typography */
+  --font-ui: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+
+  --text-page-title: 600 1.5rem/1.3 var(--font-ui);
+  --text-section-title: 600 1.05rem/1.4 var(--font-ui);
+  --text-card-title: 600 0.9rem/1.4 var(--font-ui);
+  --text-body: 400 0.875rem/1.5 var(--font-ui);
+  --text-caption: 400 0.75rem/1.4 var(--font-ui);
+  --text-table: 400 0.8125rem/1.4 var(--font-mono);
+
+  /* Layout */
+  --sidebar-width: 232px;
+  --sidebar-width-collapsed: 68px;
+  --topbar-height: 56px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --shadow-sm: 0 1px 2px rgba(30, 35, 51, 0.06);
+  --shadow-md: 0 4px 12px rgba(30, 35, 51, 0.08);
+}
